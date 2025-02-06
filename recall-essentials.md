@@ -4,7 +4,7 @@
 
 #### 1.1 Point wise (mode = 0)
 
-**核心思想：将召回视为二分类。 **
+**核心思想：将召回视为二分类。**
 
 对于一个召回模型，输入二元组<User, Item>，输出$P(User, Item)$，表示User对Item的感兴趣程度。
 
@@ -14,7 +14,7 @@
 
 #### 1.2 Pair wise (mode = 1)
 
-**核心思想：用户对正样本感兴趣的程度应该大于负样本。 **
+**核心思想：用户对正样本感兴趣的程度应该大于负样本。**
 
 对于一个召回模型，输入三元组<User, ItemPositive, ItemNegative>，输出兴趣得分$P(User, ItemPositive)$，$P(User, ItemNegative)$，表示用户对正样本物品和负样本物品的兴趣得分。
 
